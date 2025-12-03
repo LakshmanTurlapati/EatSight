@@ -1,0 +1,127 @@
+COMPREHENSIVE INGREDIENT LIST FOR NUTRITION DATABASE
+Target: ~100 ingredients from popular American & Indian dishes
+
+Based on research of popular American dishes (hamburgers, BBQ, fried chicken, mac & cheese, pizza, salads, breakfast foods) and Indian dishes (curries, biryani, dal, paneer dishes, tikka masala, samosas, dosas, naan):
+
+=== PROTEINS (20 items) ===
+1. chicken breast raw
+2. chicken thigh raw
+3. ground beef 80% lean
+4. beef steak
+5. pork chop
+6. bacon
+7. turkey breast
+8. salmon
+9. shrimp
+10. tuna
+11. eggs whole
+12. lentils red raw
+13. lentils brown raw
+14. chickpeas raw
+15. kidney beans raw
+16. black beans raw
+17. tofu
+18. lamb
+19. sausage pork
+20. white fish tilapia
+
+=== GRAINS & STARCHES (12 items) ===
+21. rice white raw
+22. rice white cooked
+23. rice brown raw
+24. rice basmati raw
+25. rice basmati cooked
+26. flour all-purpose
+27. flour whole wheat
+28. bread white
+29. pasta raw
+30. pasta cooked
+31. quinoa raw
+32. oats rolled
+33. potato raw
+34. sweet potato raw
+
+=== VEGETABLES (25 items) ===
+35. onion raw
+36. tomato raw
+37. garlic raw
+38. ginger root raw
+39. bell pepper red
+40. bell pepper green
+41. spinach raw
+42. lettuce romaine
+43. lettuce iceberg
+44. cabbage raw
+45. carrot raw
+46. cucumber raw
+47. broccoli raw
+48. cauliflower raw
+49. mushrooms raw
+50. peas green
+51. corn sweet
+52. eggplant raw
+53. okra raw
+54. zucchini raw
+55. celery raw
+56. green beans
+57. kale raw
+58. cilantro fresh
+59. jalapeno pepper
+
+=== DAIRY PRODUCTS (10 items) ===
+60. milk whole
+61. milk 2% reduced fat
+62. cream heavy
+63. yogurt plain whole milk
+64. yogurt greek plain
+65. cheese cheddar
+66. cheese mozzarella
+67. cheese parmesan
+68. paneer
+69. butter
+70. ghee
+
+=== OILS & FATS (7 items) ===
+71. olive oil
+72. vegetable oil
+73. canola oil
+74. coconut oil
+75. avocado oil
+76. avocado raw
+77. lard
+
+=== SPICES & CONDIMENTS (15 items) ===
+78. turmeric ground
+79. cumin ground
+80. coriander ground
+81. garam masala
+82. chili powder
+83. paprika
+84. cayenne pepper
+85. black pepper
+86. salt table
+87. sugar white granulated
+88. honey
+89. ketchup
+90. mayonnaise
+91. mustard prepared yellow
+92. soy sauce
+93. vinegar white
+94. bbq sauce
+
+=== NUTS & SEEDS (7 items) ===
+95. almonds
+96. cashews raw
+97. peanuts raw
+98. peanut butter
+99. walnuts
+100. sesame seeds
+101. chia seeds
+
+TOTAL: 101 ingredients
+
+Notes:
+- Includes both raw and cooked for items where cooking significantly changes nutrition (rice, pasta)
+- Specific preparation states indicated (e.g., "raw", "cooked", "ground")
+- Covers main categories: proteins, grains, vegetables, dairy, oils, spices, nuts
+- Focus on ingredients frequently used in American and Indian cuisine

@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Build outputs (we build fresh in Docker)
+frontend/dist/
+frontend/build/
+*.egg-info/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test/coverage
+coverage/
+.pytest_cache/
+.nyc_output/
+htmlcov/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads (handled by volume)
+backend/app/uploads/
+
+# Misc
+*.md
+!README.md
+.claude/
