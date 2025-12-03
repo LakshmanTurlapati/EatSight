@@ -110,10 +110,7 @@ flowchart TB
     Auth --> SQLite
     Routes --> Uploads
 
-    style Client fill:#61DAFB,color:#000
-    style Server fill:#009688,color:#fff
-    style External fill:#8B5CF6,color:#fff
-    style Database fill:#003B57,color:#fff
+
 ```
 
 ### Image Analysis Flow
@@ -230,8 +227,7 @@ flowchart TD
     Layout --> Navigation[Navigation]
     Layout --> ThemeToggle[ThemeToggle]
 
-    style App fill:#61DAFB,color:#000
-    style Router fill:#F44336,color:#fff
+
 ```
 
 ---
