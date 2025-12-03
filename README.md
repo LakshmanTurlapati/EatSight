@@ -1,7 +1,9 @@
+<p align="center">
+  <img src="frontend/public/assets/logo.png" alt="EatSight Logo" width="150">
+</p>
+
 <h1 align="center">
-  <br>
   EatSight
-  <br>
 </h1>
 
 <h4 align="center">AI-Powered Food Nutrition Analysis Platform</h4>
